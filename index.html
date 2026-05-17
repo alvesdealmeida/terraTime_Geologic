@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EDUC Games – Linha do Tempo da Terra</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #007bb5;
+    --accent: #28a745;
+    --dark: #0a0e14;
+    --card: #161b22;
+    --text: #f0f6fc;
+  }
+
+  body {
+    background: var(--dark);
+    color: var(--text);
+    font-family: 'Barlow', sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+  }
+
+  .container {
+    max-width: 800px;
+    width: 100%;
+    background: var(--card);
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #30363d;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  }
+
+  .header {
+    background: linear-gradient(135deg, var(--primary), #004a6e);
+    padding: 30px;
+    text-align: center;
+  }
+
+  .header h1 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 32pt;
+    text-transform: uppercase;
+    margin: 0;
+  }
+
+  .image-container {
+    width: 100%;
+    background: #000;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .image-container img {
+    max-width: 100%;
+    border-radius: 8px;
+    border: 2px solid #30363d;
+  }
+
+  .content {
+    padding: 30px;
+  }
+
+  .info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+  }
+
+  .info-item {
+    background: rgba(255,255,255,0.05);
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    border-bottom: 3px solid var(--primary);
+  }
+
+  .info-item span {
+    display: block;
+    font-size: 18pt;
+    font-weight: bold;
+    color: var(--primary);
+  }
+
+  .instructions {
+    background: rgba(0,0,0,0.2);
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+  }
+
+  .instructions h3 {
+    margin-bottom: 10px;
+    color: var(--primary);
+  }
+
+  .btn-container {
+    text-align: center;
+  }
+
+  .btn-play {
+    display: inline-block;
+    background: var(--accent);
+    color: white;
+    padding: 18px 50px;
+    font-size: 16pt;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 50px;
+    text-transform: uppercase;
+    transition: 0.3s;
+  }
+
+  .btn-play:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+  }
+
+  footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 10pt;
+    color: #8b949e;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="header">
+    <h1>Linha do Tempo Geológica</h1>
+    <p>Uma jornada de 4.6 bilhões de anos</p>
+  </div>
+
+  <div class="image-container">
+    <img src="https://fifa-mobile-146ba.web.app/FIFA.png" alt="Cenário Linha do Tempo">
+  </div>
+
+  <div class="content">
+    <div class="info-grid">
+      <div class="info-item">
+        <span>4.6Bi</span>
+        Anos de História
+      </div>
+      <div class="info-item">
+        <span>4</span>
+        Éons Principais
+      </div>
+      <div class="info-item">
+        <span>📱</span>
+        Mobile Ready
+      </div>
+    </div>
+
+    <div class="instructions">
+      <h3>Como Explorar:</h3>
+      <ul>
+        <li><strong>Setas Laterais:</strong> Navegue entre as Eras Geológicas.</li>
+        <li><strong>Botão Explorar:</strong> Veja detalhes de cada período da Terra.</li>
+      </ul>
+    </div>
+
+    <div class="btn-container">
+      <a href="https://fifa-mobile-146ba.web.app/" class="btn-play">Iniciar Viagem no Tempo</a>
+    </div>
+  </div>
+
+  <footer>
+    EDUC Games - Prof. Sebastião Alves de Almeida<br>
+    Colégio Municipal Professor Pedro Paulo de B. Pimentel
+  </footer>
+</div>
+
+</body>
+</html>
